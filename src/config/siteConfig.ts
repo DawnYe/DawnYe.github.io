@@ -55,14 +55,7 @@ export const siteConfig: SiteConfig = {
 		"DawnYe 的个人博客，记录学习与技术：编程、数据分析、数学以及更多值得分享的内容。",
 
 	// 站点关键词
-	keywords: [
-		"DawnYe",
-		"博客",
-		"技术分享",
-		"编程",
-		"数据分析",
-		"数学",
-	],
+	keywords: ["DawnYe", "博客", "技术分享", "编程", "数据分析", "数学"],
 
 	// 主题色
 	themeColor: {
