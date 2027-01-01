@@ -1,5 +1,6 @@
 ---
 title: "ggplot2绘图系列之（一）"
+image: ./images/both-grid.avif
 published: 2017-07-21
 description: "柱状图和条形图"
 tags: ["R", "ggplot2"]

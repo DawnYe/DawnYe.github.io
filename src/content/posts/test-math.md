@@ -1,5 +1,6 @@
 ---
 title: "Test math"
+image: ./images/firefly3.avif
 published: 2017-07-21
 description: "Test math"
 tags: ["Formula"]

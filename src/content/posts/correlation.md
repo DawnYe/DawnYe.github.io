@@ -1,5 +1,6 @@
 ---
 title: "简单相关分析"
+image: ./images/left-grid3.avif
 published: 2017-07-22
 description: "correlation analysis"
 tags: ["correlation", "corrgram", "corrplot"]

@@ -1,5 +1,6 @@
 ---
 title: "归因分值"
+image: ./images/firefly1.avif
 published: 2017-07-23
 description: "AF, PAF, PAR%"
 tags: ["AF"]

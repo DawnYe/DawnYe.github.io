@@ -1,5 +1,6 @@
 ---
 title: "Python数据分析分享--示例(1)"
+image: ./images/right-grid2.avif
 published: 2017-09-22
 description: "Python 数据分析入门"
 tags: ["Python", "data"]

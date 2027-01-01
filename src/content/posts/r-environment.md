@@ -1,5 +1,6 @@
 ---
 title: "R语言环境搭建"
+image: ./images/left-list.avif
 published: 2017-07-21
 description: "A Simple Introduction to R"
 tags: ["R", "RStudio"]
