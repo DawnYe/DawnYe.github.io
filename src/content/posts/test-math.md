@@ -1,36 +1,113 @@
 ---
 title: "Test math"
 image: ./images/anime-3.webp
-published: 2017-07-21
-description: "KaTeX 数学公式渲染测试"
-tags: ["公式"]
+published: 2027-01-01
+description: "KaTeX 数学公式渲染全面测试"
+tags: ["公式", "KaTeX"]
 author: "DawnYe"
 slug: "test-math"
 ---
 
-先测试一些行内公式：$x$、$y$、$x_1$、$y_1$。
+本文收录 KaTeX 支持的各类数学公式元素，用于测试主题渲染效果。
 
-带特殊符号的行内公式：$|\psi\rangle$、$x'$、$x^*$。
+## 行内公式
+
+最基本的行内公式：$x$、$y$、$x_1$、$y_1$。
+
+带特殊符号：$|\psi\rangle$、$x'$、$x^*$、$a_i$、$b^{ij}$。
+
+上标与下标组合：$x_i^2$、$\sum_{i=1}^{n} a_i$、$e^{i\pi}$。
 
 注意：公式中的 `|` 如果出现在表格里会破坏表格，可改用 `\lvert` 或 `\vert`，例如 $\lvert\psi\rangle$。
 
-## 行内公式与普通文字混排
+## 上下标与运算符
 
-背包问题的状态转移方程：$f[i, v] = \max(f[i - 1, v], f[i - 1, v - w[i]] + c[i])$
+求和与连乘：
 
-根据实际情况经验，在一定长度的道路上，流量越多，平均车速越慢。先将流量简单考虑为定长道路上汽车数量 $n$。
+$$\sum_{i=1}^{n} i = \frac{n(n+1)}{2} \qquad \prod_{i=1}^{n} i = n!$$
 
-现假设道路上平均车长 $s$ 为 5 米，车辆静止时车距 $X_0$ 为 1 米。又由资料得安全反应时间 $\Delta t$ 为 2 秒，且题设中正常车速 $V_a$ 为 30km/h，桥上最大车速 $V_{max}$ 为 60km/h。
+积分：
 
-## 块级公式
+$$\int_{0}^{\infty} e^{-x^2} \, dx = \frac{\sqrt{\pi}}{2}$$
 
-普通块级公式：
+极限：
+
+$$\lim_{x \to \infty} \left(1 + \frac{1}{x}\right)^x = e$$
+
+## 分数与根式
+
+$$\frac{1}{2} + \frac{\sqrt{5}}{3} = \frac{2\sqrt{5} + 3}{6} \qquad \sqrt[n]{a^m} = a^{\frac{m}{n}}$$
+
+连分数：
 
 $$
-|\psi_1\rangle = a|0\rangle + b|1\rangle
+x = a_0 + \cfrac{1}{a_1 + \cfrac{1}{a_2 + \cfrac{1}{a_3 + \cdots}}}
 $$
 
-带对齐的多行公式（`aligned` 环境）：
+## 希腊字母
+
+$$\alpha \ \beta \ \gamma \ \delta \ \epsilon \ \varepsilon \ \zeta \ \eta \ \theta \ \iota \ \kappa \ \lambda \ \mu \ \nu \ \xi \ \pi \ \rho \ \sigma \ \tau \ \upsilon \ \phi \ \varphi \ \chi \ \psi \ \omega$$
+
+$$\Gamma \ \Delta \ \Theta \ \Lambda \ \Xi \ \Pi \ \Sigma \ \Phi \ \Psi \ \Omega$$
+
+## 关系与逻辑符号
+
+$$\pm \ \times \ \div \ \leq \ \geq \ \neq \ \approx \ \equiv \ \sim \ \propto \ \infty$$
+
+$$\forall \ x \in \mathbb{R}, \ \exists \ y \in \mathbb{N}: \ y > x$$
+
+$$P \Rightarrow Q \quad P \Leftrightarrow Q \quad \neg P \land Q \lor R$$
+
+## 集合
+
+$$A \cup B \cap C \subset D \subseteq E \quad x \in A \setminus B \quad \emptyset \ \in \ \notin$$
+
+$$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R} \subset \mathbb{C}$$
+
+## 矩阵
+
+普通矩阵：
+
+$$
+\begin{pmatrix}
+a & b \\
+c & d
+\end{pmatrix}
+\begin{pmatrix}
+x \\
+y
+\end{pmatrix}
+=
+\begin{pmatrix}
+ax + by \\
+cx + dy
+\end{pmatrix}
+$$
+
+带括线与省略号的矩阵：
+
+$$
+\begin{bmatrix}
+1 & 2 & \cdots & n \\
+2 & 3 & \cdots & n+1 \\
+\vdots & \vdots & \ddots & \vdots \\
+n & n+1 & \cdots & 2n-1
+\end{bmatrix}
+$$
+
+行列式：
+
+$$
+\begin{vmatrix}
+a & b \\
+c & d
+\end{vmatrix}
+= ad - bc
+$$
+
+## 多行对齐
+
+`aligned` 环境：
 
 $$
 \begin{aligned}
@@ -39,7 +116,19 @@ $$
 \end{aligned}
 $$
 
-编号公式（`equation` 环境）：
+逐行推导：
+
+$$
+\begin{aligned}
+f(x) &= (x + 1)^2 \\
+&= x^2 + 2x + 1 \\
+&\geq 0
+\end{aligned}
+$$
+
+## 编号公式
+
+`equation` 环境（自动编号）：
 
 $$
 \begin{equation}
@@ -47,20 +136,62 @@ $$
 \end{equation}
 $$
 
-车流密度模型：
+## 分段函数
 
 $$
-X = V \cdot \Delta t + X_0
+f(x) =
+\begin{cases}
+x^2, & x \geq 0 \\
+-x, & x < 0
+\end{cases}
 $$
 
 $$
-N = \frac{L - s}{X + s} + 1
+\text{sgn}(x) =
+\begin{cases}
+1, & x > 0 \\
+0, & x = 0 \\
+-1, & x < 0
+\end{cases}
 $$
 
+## 上下注记
+
+帽子、箭头、波浪线与文字标注：
+
+$$\hat{x} \ \vec{v} \ \tilde{f} \ \bar{y} \ \overline{AB} \ \underline{CD} \ \overbrace{a + b}^{n} \ \underbrace{c + d}_{m}$$
+
+$$\overset{\frown}{AB} \quad \xrightarrow{\text{map}} \quad \xleftarrow[\text{below}]{\text{above}}$$
+
+## 数学字体
+
+$$\mathbb{R} \ \mathbb{Z} \ \mathcal{L} \ \mathcal{F} \ \mathrm{d}x \ \mathbf{v} \ \boldsymbol{\alpha} \ \mathtt{Code} \ \textsf{sans} \ \text{normal text}$$
+
+## 其他经典公式
+
+欧拉公式：
+
+$$e^{i\pi} + 1 = 0$$
+
+二次方程求根公式：
+
+$$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$
+
+高斯积分与正态分布密度：
+
+$$f(x) = \frac{1}{\sigma\sqrt{2\pi}} \exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)$$
+
+麦克斯韦方程组（微分形式）：
+
 $$
-V = \frac{1}{\Delta t} \cdot \left( \frac{L - s}{N - 1} - s - X_0 \right)
+\begin{aligned}
+\nabla \cdot \mathbf{E} &= \frac{\rho}{\epsilon_0} \\
+\nabla \cdot \mathbf{B} &= 0 \\
+\nabla \times \mathbf{E} &= -\frac{\partial \mathbf{B}}{\partial t} \\
+\nabla \times \mathbf{B} &= \mu_0 \mathbf{J} + \mu_0 \epsilon_0 \frac{\partial \mathbf{E}}{\partial t}
+\end{aligned}
 $$
 
 ---
 
-以上公式均使用 KaTeX 渲染：行内公式用单个 `$...$` 包裹，块级公式用 `$$...$$` 包裹，多行对齐使用 `aligned` 环境。
+以上覆盖 KaTeX 常用元素：行内/块级公式、上下标、分数根式、求和积分极限、希腊字母、符号表、集合、矩阵、对齐与编号、分段函数、注记、字体。写作规范：行内用 `$...$`，块级用 `$$...$$`，换行用 `\\`。

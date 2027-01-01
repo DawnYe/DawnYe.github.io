@@ -1,12 +1,12 @@
 ---
 title: "关于"
-description: "DawnYe · R 语言学习与交流"
+description: "DawnYe · 记录与分享"
 ---
 
-> R 语言学习与交流，
+> 记录与分享，
 > Sharing changes the world.
 
-你好！这里是 **DawnYe**（DawnYe）的个人博客，主要记录 **R 语言**学习过程中的笔记与心得，内容涵盖数据可视化（ggplot2）、统计分析、Meta 分析、时间序列等主题。
+你好！这里是 **DawnYe** 的个人博客，记录学习与技术相关的内容：编程、数据分析、数学以及其他值得分享的东西。
 
 ## 🛠️ 关于本站
 
