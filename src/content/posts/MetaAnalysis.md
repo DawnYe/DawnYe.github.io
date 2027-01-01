@@ -1,6 +1,6 @@
 ---
 title: "Meta Analysis in R via metafor package"
-image: ./images/anime-2.jpg
+image: ./images/cover-1.avif
 published: 2017-07-22
 description: "Meta分析"
 tags: ["R", "Meta Analysis", "metafor"]

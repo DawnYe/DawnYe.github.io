@@ -1,6 +1,6 @@
 ---
 title: "ggplot2绘图系列之（二）"
-image: ./images/anime-6.jpg
+image: ./images/anime-7.webp
 published: 2017-07-21
 description: "折线图"
 tags: ["R", "ggplot2"]

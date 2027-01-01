@@ -1,6 +1,6 @@
 ---
 title: "Time series regression studies in environmental epidemiology"
-image: ./images/anime-3.webp
+image: ./images/anime-5.webp
 published: 2017-12-28
 description: "文献阅读"
 tags: ["R", "article", "time series"]

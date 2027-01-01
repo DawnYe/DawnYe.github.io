@@ -1,6 +1,6 @@
 ---
 title: "R语言环境搭建"
-image: ./images/anime-7.webp
+image: ./images/anime-1.webp
 published: 2017-07-21
 description: "A Simple Introduction to R"
 tags: ["R", "RStudio"]

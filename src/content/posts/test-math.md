@@ -1,6 +1,6 @@
 ---
 title: "Test math"
-image: ./images/anime-1.webp
+image: ./images/anime-3.webp
 published: 2017-07-21
 description: "Test math"
 tags: ["Formula"]
