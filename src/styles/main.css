@@ -681,3 +681,9 @@ html {
 .pagination-info {
   @apply text-sm text-(--text-secondary) text-center mb-2;
 }
+
+/* 头像颜色跟随主题色（基准色相 165，青绿） */
+.profile-avatar-image {
+	filter: hue-rotate(calc((var(--hue, 165) - 165) * 1deg));
+	transition: filter 0.3s ease;
+}

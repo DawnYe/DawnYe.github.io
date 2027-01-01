@@ -3,7 +3,7 @@ title: "ggplot2绘图系列之（二）"
 published: 2017-07-21
 description: "折线图"
 tags: ["R", "ggplot2"]
-author: "207统计工作室"
+author: "DawnYe"
 slug: "ggplot2-2"
 ---
 

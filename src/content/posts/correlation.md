@@ -3,7 +3,7 @@ title: "简单相关分析"
 published: 2017-07-22
 description: "correlation analysis"
 tags: ["correlation", "corrgram", "corrplot"]
-author: "207统计工作室"
+author: "DawnYe"
 slug: "correlation"
 ---
 

@@ -3,7 +3,7 @@ title: "Meta Analysis in R via metafor package"
 published: 2017-07-22
 description: "Meta分析"
 tags: ["R", "Meta Analysis", "metafor"]
-author: "207统计工作室"
+author: "DawnYe"
 slug: "MetaAnalysis"
 ---
 The details below demonstrate how the models, methods, and techniques of Meta Analysis can be applied via the *metafor* package.

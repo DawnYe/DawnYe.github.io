@@ -5,7 +5,7 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "",
 
 	// 公告内容
-	content: "欢迎来到 207 统计工作室的博客，记录 R 语言学习笔记。",
+	content: "欢迎来到 DawnYe的博客，记录 R 语言学习笔记。",
 
 	// 是否允许用户关闭公告
 	closable: true,

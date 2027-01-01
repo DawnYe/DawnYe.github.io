@@ -3,7 +3,7 @@ title: "R语言环境搭建"
 published: 2017-07-21
 description: "A Simple Introduction to R"
 tags: ["R", "RStudio"]
-author: "207统计工作室"
+author: "DawnYe"
 slug: "r-environment"
 ---
 R语言版本

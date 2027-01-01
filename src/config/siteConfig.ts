@@ -52,7 +52,7 @@ export const siteConfig: SiteConfig = {
 
 	// 站点描述
 	description:
-		"207 统计工作室的个人博客，记录 R 语言学习与交流：数据可视化、统计分析、Meta 分析、时间序列等。",
+		"DawnYe的个人博客，记录 R 语言学习与交流：数据可视化、统计分析、Meta 分析、时间序列等。",
 
 	// 站点关键词
 	keywords: [

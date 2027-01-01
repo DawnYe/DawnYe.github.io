@@ -3,7 +3,7 @@ title: "Python数据分析分享--示例(1)"
 published: 2017-09-22
 description: "Python 数据分析入门"
 tags: ["Python", "data"]
-author: "207统计工作室"
+author: "DawnYe"
 slug: "Python数据分析--示例1"
 ---
 
