@@ -34,7 +34,7 @@ tags: [标签1, 标签2]
 正文（支持 KaTeX 公式：$E = mc^2$）
 ```
 
-推送后 GitHub Actions 自动构建并部署到 https://dawnye.github.io，约 1-2 分钟生效。
+推送后 GitHub Actions 自动构建并部署到 https://dawnye.github.io, 约 1-2 分钟生效。
 
 ## 许可
 
