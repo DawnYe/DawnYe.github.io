@@ -36,13 +36,13 @@ tags:
 
 ````yaml
 ---
-title: "Firefly"
-slug: firefly
+title: "示例项目"
+slug: example
 published: 2025-10-01
 draft: false
 order: 100
-description: "一个功能丰富的开源博客主题。"
-image: "images/firefly.avif"
+description: "一个示例开源项目。"
+image: ""
 status: "published"
 tags:
   - Astro
@@ -50,10 +50,10 @@ tags:
 link:
   - label: "GitHub"
     icon: "fa7-brands:github"
-    value: "https://github.com/CuteLeaf/Firefly"
+    value: "https://github.com/DawnYe"
   - label: "文档"
     icon: "material-symbols:menu-book"
-    value: "https://docs-firefly.cuteleaf.cn"
+    value: "https://example.com"
 lang: ""
 ---
 ````
